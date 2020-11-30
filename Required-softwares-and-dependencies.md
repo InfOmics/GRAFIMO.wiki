@@ -7,7 +7,7 @@ Before you install GRAFIMO the user must have installed:
 
 Note that is suggested to use samtools `tabix` and not the one coming with VG. If the user is not sure about which `tabix` is running, he/she can type `which tabix`, to retrieve which is the currently used `tabix`. 
 
-GRAFIMO is written in both Python and Cython. Thus, **the user will need Cython to be installed** to correctly build GRAFIMO. Cython can be obtained via pip
+GRAFIMO is written in both Python3 and Cython. Thus, **the user will need Cython to be installed** to correctly build GRAFIMO. Cython can be obtained via pip
 ```
 pip3 install Cython
 ```
