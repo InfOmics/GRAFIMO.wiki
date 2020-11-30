@@ -26,7 +26,8 @@ pip3 install -U pytest
 
 Once `pytest` has been obtained, enter the `tests` directory and launch `pytest`:
 ```
-cd tests & pytest
+cd tests 
+pytest
 ```
 
 If no error is raised, then all works properly.
