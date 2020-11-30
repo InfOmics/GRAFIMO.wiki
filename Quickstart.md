@@ -7,7 +7,7 @@ grafimo --help  # or grafimo -h
 ### GRAFIMO VG scan
 Scannig a genome variation graph (**built constructing graph for each chromosome**) for the occurrences of a DNA motif in a set of genomic regions defined in a BED file. Note that **the motif(s) can be given in MEME or JASPAR format**.
 ```
-grafimo -d /path/to/directory/stroring/my/graphs/ -b /path/to/my/bedfile -m path/to/mt/motif
+grafimo -d /path/to/directory/stroring/my/graphs/ -b /path/to/my/bedfile -m path/to/my/motif
 ```
 
 Scanning a **whole genome graph** for the occurrences of a DNA motif in a set of genomic regions defined in a BED file. Note that **the motif(s) can be given in MEME or JASPAR format**.
