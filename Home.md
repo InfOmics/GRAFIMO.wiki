@@ -16,7 +16,7 @@ GRAFIMO (GRAph-based Finding of Individual Motif Occurrences) is a command-line 
 ## Scanning VGs with GRAFIMO
 - [Single whole genome variation graph or a VG for each chromosome?](https://github.com/InfOmics/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F)
 - [Which file format for motifs?](https://github.com/InfOmics/GRAFIMO/wiki/Which-file-format-for-motifs%3F)
-- Searching motifs in genomes with a VG for each chromosome (**suggested**)
+- [Searching motifs in genomes with a VG for each chromosome](https://github.com/InfOmics/GRAFIMO/wiki/Searching-motifs-in-genomes-with-a-VG-for-each-chromosome) (**suggested**)
 - Searching motifs in a single whole genome variation graph
 
 ## Building VGs with GRAFIMO
