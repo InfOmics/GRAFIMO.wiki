@@ -65,6 +65,12 @@ GRAFIMO offers also the possibility to explore the graph structure for a user de
 grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file --top-graphs 10
 ```
 
+### Using a user defined number of cores
+
+By default GRAFIMO will use all available cores. As discussed [here]() the user can set a smaller number of cores to use, in order to limit the amount of used resources. Let us assume we want to run GRAFIMO using 4 cores
+```
+grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file --cores 4
+```
 
 
    
