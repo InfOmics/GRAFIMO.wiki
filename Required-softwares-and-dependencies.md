@@ -1,5 +1,5 @@
 Before you install GRAFIMO the user must have installed:
-- VG, v1.27.1 o later ([https://github.com/vgteam/vg](https://github.com/vgteam/vg))
+- VG, v1.27.1 or later ([https://github.com/vgteam/vg](https://github.com/vgteam/vg))
 - Tabix ([https://github.com/samtools/htslib](https://github.com/samtools/htslib))
 - Graphviz ([https://graphviz.org/](https://graphviz.org/))
 
