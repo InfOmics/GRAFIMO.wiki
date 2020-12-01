@@ -1,3 +1,5 @@
+Here will be presented how to scan a genome variation graph, built constructing a VG for each chromosome. Will also be presented some common use cases.
+
 ### Basic usage
 
 For a basic usage of GRAFIMO the user will need a directory containing the VG for all chromosomes (XG and GBWT indexes), a motif in [MEME or JASPAR format](https://github.com/InfOmics/GRAFIMO/wiki/Which-file-format-for-motifs%3F) and a [BED](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) file containing the regions where the motif will be searched.
@@ -9,7 +11,7 @@ By default GRAFIMO will create a directory in the current location called `grafi
 
 ### Using background distributions
 
-For each potential motif occurrence GRAFIMO computes a log-likelihood score, a *P*-value and a *q*-value. By default, GRAFIMO assumes a uniform background distribution for nucleotides. The user can specify a different background distribution in a text file and give it to GRAFIMO using `-k` option. An example of background file is
+For each potential motif occurrence GRAFIMO computes a log-likelihood score, a *P*-value and a *q*-value, which are weighted by the background. By default, GRAFIMO assumes a uniform background distribution for nucleotides. The user can specify a different background distribution in a text file and give it to GRAFIMO using `-k` option. An example of background file is
 ```
 A	0.2951
 C	0.2047
