@@ -7,13 +7,17 @@ Regulatory proteins, such as Transcription Factors (TFs), are key genomic elemen
 GRAFIMO (GRAph-based Finding of Individual Motif Occurrences) is a command-line tool that extends the traditional Position Weight Matrix (PWM) scanning procedure to VGs. GRAFIMO can search the occurrences of a given PWM in many genomes in a single run, accounting for the effects that SNPs, indels and potentially any structural variation (handled by VG) have on found potential motif occurrences. As result, GRAFIMO produces a report containing the statistically significant motif candidates found, reporting their frequency within the haplotypes embedded in the scanned VG and if they contain genomic variants or belong to the reference genome sequence.
 
 ## Before you start
-- [Required softwares and dependencies ](https://github.com/InfOmics/GRAFIMO/wiki/Required-softwares-and-dependencies)
+- [Required softwares and dependencies](https://github.com/InfOmics/GRAFIMO/wiki/Required-softwares-and-dependencies)
 - [Install GRAFIMO via pip](https://github.com/InfOmics/GRAFIMO/wiki/install-GRAFIMO-via-pip)
 - [Install GRAFIMO via source code](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-source-code)
 - [Install GRAFIMO via Bioconda](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-Bioconda)
 - [Use GRAFIMO via Docker](https://github.com/InfOmics/GRAFIMO/wiki/Use-GRAFIMO-via-Docker)
 
 ## Scanning VGs with GRAFIMO
+- Single whole genome variation graph or creating a VG for each chromosome?
+- Which file format for motifs?
+- Searching motifs in genomes with a VG for each chromosome
+- Searching motifs in a single whole genome variation graph
 
 ## Building VGs with GRAFIMO
 
