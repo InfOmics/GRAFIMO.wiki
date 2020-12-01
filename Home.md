@@ -22,5 +22,7 @@ GRAFIMO (GRAph-based Finding of Individual Motif Occurrences) is a command-line 
 ## Building VGs with GRAFIMO
 - [How to build a genome VG with GRAFIMO](https://github.com/InfOmics/GRAFIMO/wiki/How-to-build-genome-VG-with-GRAFIMO)
 
-## GRAFIMO result description and interpretation
+## GRAFIMO results description
+- GRAFIMO output
+
 
