@@ -104,6 +104,13 @@ grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /
 ```
 
 
+### For more options
+
+For more options available when running GRAFIMO, type from command-line
+```
+grafimo -h 
+```
+
 ### GRAFIMO results description
 
 GRAFIMO results are reported in three files (stored in output directory):
