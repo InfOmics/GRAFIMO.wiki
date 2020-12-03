@@ -1,4 +1,4 @@
-[Home](https://github.com/InfOmics/GRAFIMO/wiki/Welcome-to-GRAFIMO-wiki!)
+[Home](https://github.com/InfOmics/GRAFIMO/wiki)
 
 [Required softwares and dependencies](https://github.com/InfOmics/GRAFIMO/wiki/Required-softwares-and-dependencies)
 
