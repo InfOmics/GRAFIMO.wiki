@@ -16,9 +16,9 @@ GRAFIMO (GRAph-based Finding of Individual Motif Occurrences) is a command-line 
 
 In this section will be presented how to run GRAFIMO and some advanced options. Here we assume that the genome variation graph (VG) has been built constructing a VG for each chromosome. **If you have a single whole genome variation graph, substitute `-d` argument with `-g` followed by the path to your whole genome VG**. 
 
-**Note that in both cases the XG and GBWT indexes must be stored in the same location**.
+Note that in both cases the XG and GBWT indexes must be stored in the same location.
 
-**Doubts on building genomes as single whole genome variation graph or constructing a VG for each chromosome? Check out our [discussion](https://github.com/InfOmics/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F)**.
+Doubts on building genomes as single whole genome variation graph or constructing a VG for each chromosome? Check out our [discussion](https://github.com/InfOmics/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F).
 
 ## Input
 GRAFIMO requires three mandatory arguments:
@@ -26,7 +26,7 @@ GRAFIMO requires three mandatory arguments:
 - **path to PWM motif file** in [MEME or JASPAR format](https://github.com/InfOmics/GRAFIMO/wiki/Which-file-format-for-motifs%3F)
 - **[BED file](https://genome.ucsc.edu/FAQ/FAQformat.html#format1) containing a set of genomic regions**, where GRAFIMO will search the potential motif occurrences
 
-## How to run GRAFIMO
+## Run
 To run GRAFIMO from command-line
 ```
 grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file
@@ -51,7 +51,7 @@ grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /
 For an example of background files accepted by GRAFIMO, take a look at [`bg_nt`](https://github.com/InfOmics/GRAFIMO/blob/master/tutorials/findmotif_tutorial/data/bg_nt) in `tutorials/findmotif_tutorial/data` directory.
 
 
-### How to set thresholds on motif occurrences statistical significance
+### Setting thresholds on motif occurrences statistical significance
 
 By default GRAFIMO applies a threshold of 1e-4 on the *P*-value of each retrieved potential motif occurrence. So, will be reported the motif candidates with an associated *P*-value smaller than 1e-4. The threshold can be changed by using the `-t` option. For example, let us set a threshold of 1e-3 on the *P*-values
 ```
@@ -78,7 +78,7 @@ It is possible to limit GRAFIMO search for potential motif occurrences to a subs
 grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /path/to/my/bed/file -c 2 10 X
 ```
 
-### GRAFIMO output options
+### Setting output options
 
 As mentioned in **"How to run GRAFIMO"** section, by default, GRAFIMO creates a directory named `grafimo_out_PID_MOTIFID`, which contains the results. To store GRAFIMO results in a different directory (can be both a new or an already existing directory), we call GRAFIMO with `-o` option
 ```
@@ -96,7 +96,7 @@ grafimo findmotif -d /path/to/my/xg/and/gbwt/directory -m /path/to/my/motif -b /
 ```
 
 
-### Using a user defined number of cores
+### Setting the number of cores
 
 By default, GRAFIMO will use all available cores. As discussed [here](https://github.com/InfOmics/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F), the user can set a smaller number of used cores, in order to limit the amount of required resources. For example, to run GRAFIMO using just four cores, we type
 ```
@@ -111,7 +111,7 @@ For more options available when running GRAFIMO, type from command-line
 grafimo -h 
 ```
 
-### GRAFIMO results description
+## Results description
 
 GRAFIMO results are reported in three files (stored in output directory):
 - **tab-delimited report (TSV report)**
