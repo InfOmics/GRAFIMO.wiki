@@ -10,6 +10,8 @@
 
 [Use GRAFIMO via Docker](https://github.com/InfOmics/GRAFIMO/wiki/Use-GRAFIMO-via-Docker)
 
+[Building genome variation graphs (VGs) with GRAFIMO](https://github.com/InfOmics/GRAFIMO/wiki/Building-genome-variation-graphs-(VGs)-with-GRAFIMO)
+
 [Single whole genome variation graph or a VG for each chromosome?](https://github.com/InfOmics/GRAFIMO/wiki/Single-whole-genome-variation-graph-or-a-VG-for-each-chromosome%3F)
 
 [Which file format for motifs?](https://github.com/InfOmics/GRAFIMO/wiki/Which-file-format-for-motifs%3F)
