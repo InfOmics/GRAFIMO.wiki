@@ -6,7 +6,7 @@
 
 [Install GRAFIMO via source code](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-source-code)
 
-[Install GRAFIMO via Bioconda](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-Bioconda)
+[Install GRAFIMO via Bioconda](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-Bioconda-(Linux-users-only))
 
 [Use GRAFIMO via Docker](https://github.com/InfOmics/GRAFIMO/wiki/Use-GRAFIMO-via-Docker-(All-Operating-Systems-including-Windows-and-MacOS))
 
