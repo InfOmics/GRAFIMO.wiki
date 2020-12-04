@@ -8,7 +8,7 @@
 
 [Install GRAFIMO via Bioconda](https://github.com/InfOmics/GRAFIMO/wiki/Install-GRAFIMO-via-Bioconda)
 
-[Use GRAFIMO via Docker](https://github.com/InfOmics/GRAFIMO/wiki/Use-GRAFIMO-via-Docker)
+[Use GRAFIMO via Docker](https://github.com/InfOmics/GRAFIMO/wiki/Use-GRAFIMO-via-Docker-(All-Operating-Systems-including-Windows-and-MacOS))
 
 [Building genome variation graphs (VGs) with GRAFIMO](https://github.com/InfOmics/GRAFIMO/wiki/Building-genome-variation-graphs-(VGs)-with-GRAFIMO)
 
